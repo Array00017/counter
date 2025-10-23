@@ -1,0 +1,18 @@
+Add the following lines to your ~/.zshrc if they are not already present:
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \ . "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \ . "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+You can append them safely with:
+
+printf '\nexport NVM_DIR="$HOME/.nvm"\n[ -s "$NVM_DIR/nvm.sh" ] && \\ . "$NVM_DIR/nvm.sh"  # This loads nvm\n[ -s "$NVM_DIR/bash_completion" ] && \\ . "$NVM_DIR/bash_completion"  # This loads nvm bash_completion\n' >> ~/.zshrc
+
+After editing, reload your shell with:
+
+source ~/.zshrc
+
+Or run the following now to make nvm available in this session:
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
